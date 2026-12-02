@@ -60,3 +60,63 @@ else:
           print("stop codon found",dna[-3:])
         else:
           print("stop codon not found")
+
+#using function
+dna="TGGCCAATTAGGGTT"
+print(f"dna has {dna.count('T')} T bases")
+gc=(dna.count("G")+dna.count("C")) / len(dna)*100
+print(f"GC Content:{gc:.1f}%")
+
+#using for loop
+#1 total=0
+dna="ATGGGCAAATTT"
+for base in dna:
+  if base=="A":
+    total=total+1
+print(total)
+#2 dna="ATTTGCGGACCATT"
+for base in range(0,len(dna),3):
+  print(dna[base:base+3])
+#3 dna="ATTGGACCATGC"
+for position,base in enumerate(dna):
+  if base=="A":
+    print(position)
+#4 sum of items in list using loop
+dna=[56,25,36,98,73]
+total=0
+for item in dna:
+  total=total+item
+print(total)
+
+#5 complement and reverse compliment using loop
+comp={"A":"T", "T":"A","G":"C","C":"G"}
+dna="ATGAATGGCCA"
+result=""
+for base in dna:
+  result=result+comp[base]
+print(result)
+print(result[::-1])
+
+#6 creating list using loop
+code=[]
+dna="ATTAGCATGGCCA"
+for base in range(1,len(dna),3):
+  code.append(dna[base:base+3])
+print(code)
+print(type(code))
+
+#7 Converting dna in rna
+dna="ATGGATTTACG"
+rna=""
+for base in dna:
+  if base=="T":
+    rna=rna+"U"
+  else:
+    rna=rna+base
+print(rna)
+
+
+
+
+
+
