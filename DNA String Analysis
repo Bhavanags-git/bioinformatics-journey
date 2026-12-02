@@ -1,0 +1,17 @@
+dna="ATGCCGTAGCTAGGCTA"
+print(dna)
+length=len(dna)
+print("length:",length)
+print("A:",dna.count("A"))
+print("T:",dna.count("T"))
+print("G:",dna.count("G"))
+print("C:",dna.count("C"))
+gc=(dna.count("G")+dna.count("C")) / length *100
+print("GC Perc:", round(gc,1),"%")
+rna=dna.replace("T","U")
+print("RNA:",rna)
+
+if "ATG" in dna:
+  print("ATG found")
+else:
+  print("no start codon")
